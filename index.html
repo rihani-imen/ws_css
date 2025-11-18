@@ -1,0 +1,155 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steve Jobs</title>
+    
+    <!-- Google Fonts: Roboto + Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons (for icons in navigation and sections) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <!--  NAVIGATION BAR /link to a section -->
+        <nav>
+            <ul>
+                <li><a href="#home"><i class="fas fa-house"></i> Home</a></li>
+                <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#work"><i class="fas fa-briefcase"></i> Work</a></li>
+                <li><a href="#resume"><i class="fas fa-file"></i> Resume</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!--   this is a HOME SECTION -->
+        <section id="home" class="section">
+            <h1>Explore the world of Steve Jobs</h1>
+            <div class="home-images">
+                <!-- Main portrait image of Steve Jobs -->
+                <img src="./assets/img/img.jpg" alt="Portrait de Steve Jobs" class="portrait">
+            </div>
+            <!-- Short introduction about Steve Jobs -->
+            <p>Steve Jobs was a visionary whose ideas gave birth to iconic products such as the iPhone, the iPad, and the Mac.</p>
+        </section>
+
+        <!-- this is a ABOUT SECTION -->
+        <section id="about" class="section">
+            <h2><i class="fas fa-user"></i> About</h2>
+            <!-- General biography -->
+            <p>
+                Steve Jobs, born on February 24, 1955 in San Francisco, California, and died on October 5, 2011, was an American entrepreneur and inventor, often described as a visionary...
+            </p>
+            <!-- Key achievements listed in an ordered list -->
+            <h3>Achievements:</h3>
+            <ol>
+                <li>Co-founder of Apple</li>
+                <li>Launch of the iPhone and iPad</li>
+                <li>Founder of Pixar</li>
+            </ol>
+        </section>
+
+        <!-- this is a WORK SECTION-->
+        <section id="work" class="section">
+            <h2><i class="fas fa-briefcase"></i> Work</h2>
+            <p>Steve Jobs led numerous projects and innovations that transformed the world of technology.</p>
+            
+            <!-- table showing projects -->
+            <table class="modern-table">
+                <tr>
+                    <th>Project / Innovation</th>
+                    <th>Description</th>
+                    <th>Date</th>
+                </tr>
+                <tr>
+                    <td>Apple I and Apple II</td>
+                    <td>First revolutionary personal computers.</td>
+                    <td>1976 – 1977</td>
+                </tr>
+                <tr>
+                    <td>Macintosh</td>
+                    <td>First consumer computer with a graphical user interface.</td>
+                    <td>1984</td>
+                </tr>
+                <tr>
+                    <td>iPod and iTunes</td>
+                    <td>Revolution in digital music and content sharing.</td>
+                    <td>2001 – 2003</td>
+                </tr>
+                <tr>
+                    <td>iPhone</td>
+                    <td>Innovative smartphone that transformed the mobile industry.</td>
+                    <td>2007</td>
+                </tr>
+                <tr>
+                    <td>iPad</td>
+                    <td>Popular and modern tablet, changing the use of laptops.</td>
+                    <td>2010</td>
+                </tr>
+                <tr>
+                    <td>Pixar</td>
+                    <td>Creation of successful animated films like Toy Story.</td>
+                    <td>1986 – 2006</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- this is a RESUME SECTION  -->
+        <section id="resume" class="section">
+            <h2><i class="fas fa-file"></i> Resume</h2>
+            <!-- Local video embedded -->
+            <video width="634" height="351" controls>
+                <source src="./assets/video/6036611_Senior_Man_3840x2160.mp4" type="video/mp4">
+                Your browser does not support the video.
+            </video>
+
+            <!-- YouTube embedded video -->
+            <iframe width="634" height="351" src="https://www.youtube.com/embed/nqPRLpeayOk" 
+                    title="🎙️ Story of Steve Jobs' Greatest Success" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+            </iframe>
+        </section>
+
+        <!-- this is a CONTACT SECTION -->
+        <section id="contact" class="section">
+            <h2><i class="fas fa-envelope"></i> Contact</h2>
+            
+            <!-- Contact form -->
+            <form>
+                <label>Name</label>
+                <input type="text" placeholder="Write your name" /><br><br>
+                
+                <label>Email:</label><br>
+                <input type="email" placeholder="Write your email"><br><br>
+                
+                <label>Message:</label><br>
+                <textarea name="message" rows="5" placeholder="Write your message"></textarea><br><br>
+                
+                <!-- Submit button -->
+                <button type="submit" class="button">Send</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER of the page  -->
+    <footer class="footer">
+        <hr>
+        Thanks for your visit |
+        <!-- Social media links -->
+        <a href="https://www.facebook.com/stevejobs/" target="_blank"><i class="fab fa-facebook"></i> Facebook</a> | 
+        <a href="https://twitter.com/SteveJobsFeed" target="_blank"><i class="fab fa-twitter"></i> Twitter</a>
+    </footer>
+
+</body>
+</html>
